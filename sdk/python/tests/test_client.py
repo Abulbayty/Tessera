@@ -7,6 +7,8 @@ import pytest
 from pydantic import ValidationError
 
 from tessera_sdk import (
+import utils.transport
+import utils.session
     AddressCompliance,
     AddressHolding,
     Asset,
